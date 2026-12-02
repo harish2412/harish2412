@@ -138,7 +138,7 @@ YOLOv8m with tiled inference that names **33 of 44** celebrities in a single gro
 ## 🏆 Achievements
 
 🥈 **2nd place**, Google MLOps Expo 2025 (Northeastern and Google Cloud)<br/>
-☁️ **Google Cloud Digital Leader** certification
+☁️ **Google Cloud Digital Leader** (2023)
 
 <div align="center">
 
