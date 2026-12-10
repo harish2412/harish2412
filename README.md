@@ -32,12 +32,22 @@ My work covers agentic AI, computer vision, and applied deep learning, with a ba
 <tr>
 <td width="50%" valign="top">
 
+### 💼 [Workforce Taxonomy Engine](https://github.com/harish2412/workforce-taxonomy-engine)
+Skill and task taxonomies from 400 job postings, checked against ESCO and O*NET, with an initiative planner. **93.8%** of skill statements match ESCO.
+
+`Leiden` `Qwen3` `Supabase` `Next.js`
+
+</td>
+<td width="50%" valign="top">
+
 ### 🧠 [Multi-Agent Metabolic System](https://github.com/harish2412/multi-agent-metabolic-system)
 LangGraph agents that answer questions about glucose, meal, lab, and gut data. Every number is computed in code, and every answer passes guardrails and a critic model.
 
 `LangGraph` `Cerebras` `Streamlit` `SciPy`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🏙️ [Boston 311](https://github.com/harish2412/boston311)
@@ -46,8 +56,6 @@ Airflow pipelines that load cases from Boston's old and new 311 systems into one
 `Airflow` `BigQuery` `GCS` `Docker`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🗄️ [Text2SQL](https://github.com/harish2412/text2sql)
@@ -56,6 +64,8 @@ Plain English to SQL across many databases. FAISS finds the right schema and a f
 `T5` `FAISS` `PyTorch` `Flask`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎨 [Text-to-Image Diffusion](https://github.com/harish2412/text-to-image-diffusion)
@@ -64,8 +74,6 @@ Three Stable Diffusion v1.5 setups compared on COCO captions, scored with FID, I
 `Diffusers` `Stable Diffusion` `CLIP` `PyTorch`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 👤 [CelebA Face Identification](https://github.com/harish2412/celeba-face-identification)
@@ -74,23 +82,14 @@ ArcFace models that identify faces across 5,000 celebrities. **92.36%** top 1 ac
 `PyTorch` `timm` `ArcFace`
 
 </td>
-<td width="50%" valign="top">
-
-### 👥 [CelebA Multi-Face Detection](https://github.com/harish2412/celeba-multi-face-detection)
-YOLOv8m with tiled inference that names **33 of 44** celebrities in a single group image.
-
-`YOLOv8` `OpenCV` `PyTorch`
-
-</td>
 </tr>
 </table>
-
-<!-- Add workforce-taxonomy-engine here once the task side is in -->
 
 <details>
 <summary><b>📂 More projects</b></summary>
 <br/>
 
+- 👥 [CelebA Multi-Face Detection](https://github.com/harish2412/celeba-multi-face-detection) names **33 of 44** celebrities in a single group image with YOLOv8m and tiled inference
 - 🩺 [Stroke Risk Prediction](https://github.com/harish2412/stroke-risk-prediction) compares six models on imbalanced clinical data, with **79.17%** sensitivity on the rare stroke class
 - 📦 [Amazon Books ETL](https://github.com/harish2412/amazon-books-etl) runs a scheduled Airflow pipeline into Postgres with Docker Compose
 - ⚙️ [MLOps Course Labs](https://github.com/harish2412/mlops-course-labs) collects six labs on Airflow, FastAPI, Terraform, Apache Beam, logging, and GitHub Actions
@@ -112,6 +111,7 @@ YOLOv8m with tiled inference that names **33 of 44** celebrities in a single gro
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Leiden](https://img.shields.io/badge/Leiden-0F766E?style=for-the-badge)
 
 **LLMs and Agents**<br/>
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
@@ -125,6 +125,7 @@ YOLOv8m with tiled inference that names **33 of 44** celebrities in a single gro
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 **Cloud and MLOps**<br/>
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
