@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-labelledby="title">
+<title id="title">Project map. Each dot is a project, and projects that share a tool are linked by it.</title>
+<defs>
+<clipPath id="card"><rect x="1" y="1" width="998" height="598" rx="18"/></clipPath>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1" fill="#15171c" fill-opacity="0.16"/></pattern>
+</defs>
+<rect x="1" y="1" width="998" height="598" rx="18" fill="#f6f6f3"/>
+<g clip-path="url(#card)">
+<rect width="1000" height="600" fill="url(#dots)"/>
+<g fill="#7C3AED" opacity="0.09"><polygon points="613.7,372.4 562.3,224.8 733.6,117.8 820.0,230.7 769.3,351.0 620.0,378.2"/><polygon points="397.7,418.7 378.7,350.5 399.0,235.7 476.7,178.4 562.3,224.8 613.7,372.4"/></g>
+<g fill="#0891B2" opacity="0.09"><polygon points="443.7,0.0 746.7,0.0 733.6,117.8 562.3,224.8 476.7,178.4"/></g>
+<g fill="#D97706" opacity="0.09"><polygon points="390.0,600.0 124.2,600.0 192.5,414.7 390.0,436.7"/><polygon points="192.5,414.7 185.2,342.2 195.0,327.5 378.7,350.5 397.7,418.7 390.0,436.7"/><polygon points="620.0,600.0 390.0,600.0 390.0,436.7 397.7,418.7 613.7,372.4 620.0,378.2"/><polygon points="124.2,600.0 0.0,600.0 0.0,315.7 185.2,342.2 192.5,414.7"/><polygon points="772.5,600.0 620.0,600.0 620.0,378.2 769.3,351.0 835.9,422.4"/></g>
+<g fill="#DB2777" opacity="0.09"><polygon points="220.8,0.0 443.7,0.0 476.7,178.4 399.0,235.7 221.3,202.4 206.3,174.8"/><polygon points="0.0,0.0 220.8,0.0 206.3,174.8 0.0,204.3"/><polygon points="0.0,315.7 0.0,204.3 206.3,174.8 221.3,202.4 195.0,327.5 185.2,342.2"/><polygon points="195.0,327.5 221.3,202.4 399.0,235.7 378.7,350.5"/></g>
+<g fill="#059669" opacity="0.09"><polygon points="1000.0,431.1 1000.0,600.0 772.5,600.0 835.9,422.4"/><polygon points="1000.0,213.6 1000.0,431.1 835.9,422.4 769.3,351.0 820.0,230.7"/><polygon points="746.7,0.0 1000.0,0.0 1000.0,213.6 820.0,230.7 733.6,117.8"/></g>
+</g>
+<rect x="1" y="1" width="998" height="598" rx="18" fill="none" stroke="#dcdcd6" stroke-width="2"/>
+<g stroke="#555b67" stroke-width="1.5" stroke-opacity="0.7">
+<line x1="600" y1="90" x2="330" y2="140"/>
+<line x1="500" y1="470" x2="740" y2="470"/>
+<line x1="740" y1="470" x2="880" y2="520"/>
+<line x1="700" y1="250" x2="500" y2="470"/>
+<line x1="290" y1="380" x2="500" y2="470"/>
+<line x1="280" y1="470" x2="290" y2="380"/>
+<line x1="280" y1="470" x2="500" y2="470"/>
+<line x1="470" y1="330" x2="300" y2="300"/>
+<line x1="700" y1="250" x2="600" y2="90"/>
+<line x1="90" y1="120" x2="110" y2="260"/>
+<line x1="880" y1="520" x2="890" y2="330"/>
+</g>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12" fill="#555b67" text-anchor="middle">
+<rect x="422.3" y="105.0" width="85.3" height="20.0" rx="10" fill="#f6f6f3" stroke="#dcdcd6"/>
+<text x="465.0" y="119.3">Transformers</text>
+<rect x="573.0" y="460.0" width="94.0" height="20.0" rx="10" fill="#f6f6f3" stroke="#dcdcd6"/>
+<text x="620.0" y="474.3">GitHub Actions</text>
+<rect x="779.0" y="485.0" width="62.0" height="20.0" rx="10" fill="#f6f6f3" stroke="#dcdcd6"/>
+<text x="810.0" y="499.3">XGBoost</text>
+<rect x="571.7" y="350.0" width="56.7" height="20.0" rx="10" fill="#f6f6f3" stroke="#dcdcd6"/>
+<text x="600.0" y="364.3">FastAPI</text>
+<rect x="370.0" y="415.0" width="50.0" height="20.0" rx="10" fill="#f6f6f3" stroke="#dcdcd6"/>
+<text x="395.0" y="429.3">Airflow</text>
+<rect x="260.0" y="415.0" width="50.0" height="20.0" rx="10" fill="#f6f6f3" stroke="#dcdcd6"/>
+<text x="285.0" y="429.3">Airflow</text>
+<rect x="365.0" y="460.0" width="50.0" height="20.0" rx="10" fill="#f6f6f3" stroke="#dcdcd6"/>
+<text x="390.0" y="474.3">Airflow</text>
+<rect x="362.7" y="305.0" width="44.7" height="20.0" rx="10" fill="#f6f6f3" stroke="#dcdcd6"/>
+<text x="385.0" y="319.3">SciPy</text>
+<rect x="583.0" y="160.0" width="134.0" height="20.0" rx="10" fill="#f6f6f3" stroke="#dcdcd6"/>
+<text x="650.0" y="174.3">sentence-transformers</text>
+<rect x="70.7" y="180.0" width="58.7" height="20.0" rx="10" fill="#f6f6f3" stroke="#dcdcd6"/>
+<text x="100.0" y="194.3">PyTorch</text>
+<rect x="849.3" y="415.0" width="71.3" height="20.0" rx="10" fill="#f6f6f3" stroke="#dcdcd6"/>
+<text x="885.0" y="429.3">scikit-learn</text>
+</g>
+<circle cx="90" cy="120" r="11" fill="#DB2777" fill-opacity="0.22"/><circle cx="90" cy="120" r="6" fill="#DB2777"/>
+<circle cx="110" cy="260" r="11" fill="#DB2777" fill-opacity="0.22"/><circle cx="110" cy="260" r="6" fill="#DB2777"/>
+<circle cx="330" cy="140" r="11" fill="#DB2777" fill-opacity="0.22"/><circle cx="330" cy="140" r="6" fill="#DB2777"/>
+<circle cx="300" cy="300" r="11" fill="#DB2777" fill-opacity="0.22"/><circle cx="300" cy="300" r="6" fill="#DB2777"/>
+<circle cx="600" cy="90" r="11" fill="#0891B2" fill-opacity="0.22"/><circle cx="600" cy="90" r="6" fill="#0891B2"/>
+<circle cx="700" cy="250" r="11" fill="#7C3AED" fill-opacity="0.22"/><circle cx="700" cy="250" r="6" fill="#7C3AED"/>
+<circle cx="470" cy="330" r="11" fill="#7C3AED" fill-opacity="0.22"/><circle cx="470" cy="330" r="6" fill="#7C3AED"/>
+<circle cx="870" cy="120" r="11" fill="#059669" fill-opacity="0.22"/><circle cx="870" cy="120" r="6" fill="#059669"/>
+<circle cx="890" cy="330" r="11" fill="#059669" fill-opacity="0.22"/><circle cx="890" cy="330" r="6" fill="#059669"/>
+<circle cx="880" cy="520" r="11" fill="#059669" fill-opacity="0.22"/><circle cx="880" cy="520" r="6" fill="#059669"/>
+<circle cx="90" cy="400" r="11" fill="#D97706" fill-opacity="0.22"/><circle cx="90" cy="400" r="6" fill="#D97706"/>
+<circle cx="290" cy="380" r="11" fill="#D97706" fill-opacity="0.22"/><circle cx="290" cy="380" r="6" fill="#D97706"/>
+<circle cx="280" cy="470" r="11" fill="#D97706" fill-opacity="0.22"/><circle cx="280" cy="470" r="6" fill="#D97706"/>
+<circle cx="500" cy="470" r="11" fill="#D97706" fill-opacity="0.22"/><circle cx="500" cy="470" r="6" fill="#D97706"/>
+<circle cx="740" cy="470" r="11" fill="#D97706" fill-opacity="0.22"/><circle cx="740" cy="470" r="6" fill="#D97706"/>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="14" fill="#15171c">
+<text x="105.0" y="124.0" text-anchor="start">CelebA Face Identification</text>
+<text x="125.0" y="264.0" text-anchor="start">CelebA Multi-Face Detection</text>
+<text x="330.0" y="165.1" text-anchor="middle">Text-to-Image Diffusion</text>
+<text x="285.0" y="304.0" text-anchor="end">EEG Epilepsy Detection</text>
+<text x="615.0" y="94.0" text-anchor="start">Text2SQL</text>
+<text x="715.0" y="254.0" text-anchor="start">Workforce Taxonomy Engine</text>
+<text x="470.0" y="355.1" text-anchor="middle">Multi-Agent Metabolic System</text>
+<text x="870.0" y="145.1" text-anchor="middle">LA Crime Analysis</text>
+<text x="890.0" y="312.1" text-anchor="middle">RFM Customer Segmentation</text>
+<text x="880.0" y="545.1" text-anchor="middle">Stroke Risk Prediction</text>
+<text x="105.0" y="404.0" text-anchor="start">EV Charging Database</text>
+<text x="290.0" y="362.1" text-anchor="middle">Amazon Books ETL</text>
+<text x="265.0" y="474.0" text-anchor="end">Boston 311</text>
+<text x="500.0" y="495.1" text-anchor="middle">MLOps Course Labs</text>
+<text x="740.0" y="452.1" text-anchor="middle">US Grid Outage Analytics</text>
+</g>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">
+<text x="40" y="40" fill="#DB2777">VISION AND DEEP LEARNING</text>
+<text x="520" y="40" fill="#0891B2">NLP AND RETRIEVAL</text>
+<text x="520" y="230" fill="#7C3AED">LLMS AND AGENTS</text>
+<text x="800" y="40" fill="#059669">CLASSIC ML</text>
+<text x="40" y="580" fill="#D97706">DATA ENGINEERING AND MLOPS</text>
+</g></svg>
